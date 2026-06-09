@@ -1,0 +1,86 @@
+.film {
+  position: relative;
+  min-height: calc(100vh - 72px);
+  overflow: hidden;
+  color: white;
+}
+
+.film__backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.film__backdrop img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.film__overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0, 0, 0) 3%,
+      rgba(0, 0, 0, 0.9) 15%,
+      rgba(0, 0, 0, 0.45) 45%,
+      rgba(0, 0, 0, 0.15) 70%,
+      rgba(0, 0, 0, 0) 100%
+    ),
+    linear-gradient(180deg, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0) 15%, rgba(0, 0, 0, 0) 100%);
+}
+
+.film__content {
+  position: relative;
+  z-index: 3;
+
+  max-width: 600px;
+  padding: 120px 0 0 100px;
+}
+
+.film__logo {
+  width: auto;
+  max-height: 100px;
+  max-width: 600px;
+  margin-bottom: 30px;
+}
+
+.film__content h1 {
+  font-size: 64px;
+  margin-bottom: 20px;
+}
+
+.film__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 20px;
+  font-size: 18px;
+  opacity: 0.8;
+}
+
+.film__rating {
+  color: #03e952;
+  font-weight: 600;
+}
+
+.film__desc {
+  font-size: 22px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.film__button {
+  margin-top: 60px;
+  padding: 14px 32px;
+  border: none;
+  border-radius: 12px;
+  background: #ff5500;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+}

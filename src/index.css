@@ -1,0 +1,64 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0 auto;
+}
+
+label,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  font-family: sans-serif;
+}
+
+button {
+  border: none;
+  cursor: pointer;
+  background: transparent;
+}
+
+input {
+  border: none;
+}
+
+span {
+  font-family: sans-serif;
+}
+
+img {
+  width: 100%;
+}
+
+a {
+  text-decoration: none;
+  cursor: pointer;
+  font-family: sans-serif;
+  color: inherit;
+  display: flex;
+  justify-content: center;
+}
+
+.cntr {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.flc {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flb {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}

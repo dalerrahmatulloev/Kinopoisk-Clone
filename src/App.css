@@ -1,0 +1,38 @@
+.navbar {
+    background-color: #000;
+}
+
+.navbar__content {
+    height: 72px;
+}
+
+.navbar__actions {
+    display: flex;
+    gap: 20px;
+}
+
+.navbar__search {
+    width: 326px;
+    height: 33px;
+    border-radius: 8px;
+    background-color: rgba(255,255,255,.15);
+}
+
+.navbar__search input {
+    color: rgb(180, 180, 180);
+    padding: 8px 0 8px 16px;
+    background-color: transparent;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+.navbar__search button {
+    padding: 0 5px;
+    display: flex;
+    justify-content: center;
+}
+
+.navbar__watchThen {
+    width: 24px;
+}
